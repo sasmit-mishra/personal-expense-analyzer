@@ -1,0 +1,11 @@
+Date,Category,Amount,Payment_Mode
+01-12-2026,Food,250,UPI
+02-12-2026,Transport,100,Cash
+03-12-2026,Shopping,1200,UPI
+04-12-2026,Food,350,Card
+05-12-2026,Entertainment,500,UPI
+06-12-2026,Transport,150,Cash
+07-12-2026,Food,200,UPI
+08-12-2026,Shopping,800,Card
+09-12-2026,Entertainment,300,Cash
+10-12-2026,Transport,100,UPI
